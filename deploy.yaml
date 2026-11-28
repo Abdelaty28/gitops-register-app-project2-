@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: register-app-container
-          image: 11mahmoud04/register-app:18
+          image: 11mahmoud04/register-app:20
           resources:
             limits:
               memory: "256Mi"
